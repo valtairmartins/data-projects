@@ -19,8 +19,6 @@
 
 Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, conectando conhecimento tecnológico, visão analítica e compreensão dos desafios de negócio.
 
-Atualmente, também compartilho conhecimento como autor independente de artigos técnicos publicados na DIO.
-
 
 ## 🔹 Visão e Atuação
 
