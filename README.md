@@ -27,20 +27,6 @@ Acredito que o verdadeiro valor dos dados não está apenas na tecnologia utiliz
 
 Atualmente, também compartilho conhecimento como autor independente de artigos técnicos publicados na DIO.
 
-## Visão de atuação
-
-**Da estratégia à inteligência de dados.**
-
-<p align="center">
-  <img src="./tabela.svg" alt="Dimensão e Aplicação" width="100%">
-</p>
-| :--- | :--- |
-| **Governança de Dados** | Organização, qualidade, documentação, metadados e linhagem |
-| **Engenharia de Dados** | Ingestão, transformação, integração e processamento de dados |
-| **Analytics e BI** | Indicadores, análises exploratórias, visualizações e inteligência de negócio |
-| **Ciência de Dados** | Estatística, inferência, identificação de padrões e modelagem preditiva |
-| **Inteligência Artificial** | Aplicação de técnicas inteligentes para análise e resolução de problemas |
-
 
 ## Portfólio e publicações
 
