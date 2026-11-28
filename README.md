@@ -27,6 +27,7 @@ Atualmente, também compartilho conhecimento como autor independente de artigos 
 
 ### 🔹 Visão e Atuação
 
+
 | Dimensão | Aplicação |
 | :--- | :--- |
 | **Governança de Dados** | Organização, qualidade, documentação, metadados e linhagem |
@@ -36,7 +37,7 @@ Atualmente, também compartilho conhecimento como autor independente de artigos 
 | **Inteligência Artificial** | Aplicação de técnicas inteligentes para análise e resolução de problemas |
 
 
-## Portfólio e publicações
+## 🔹 Portfólio e publicações
 
 **Conhecimento aplicado, projetos práticos e produção técnica.**
 
