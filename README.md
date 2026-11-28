@@ -50,13 +50,20 @@ Atualmente, também compartilho conhecimento como autor independente de artigos 
 
 Autor independente de conteúdos técnicos sobre Engenharia, Análise e Ciência de Dados, compartilhando conhecimentos, metodologias e aplicações práticas.
 
-[**Acessar artigos técnicos publicados →**](https://dio.me/articles/da-engenharia-a-analise-e-ciencia-de-dados-e77656e49913)
-
+<p>
+  <a href="https://dio.me/articles/da-engenharia-a-analise-e-ciencia-de-dados-e77656e49913">
+    <img src="https://img.shields.io/badge/DIO-ARTIGOS%20TÉCNICOS-8A2BE2?style=for-the-badge&logo=bookstack&logoColor=white" alt="Artigos técnicos DIO">
+  </a>
+</p>
 ### Projetos práticos — GitHub
 
 Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e soluções orientadas a problemas de negócio.
 
-[**Explorar projetos e aplicações →**](https://github.com/valtairmartins/)
+<p>
+  <a href="https://github.com/valtairmartins/">
+    <img src="https://img.shields.io/badge/GITHUB-PROJETOS%20PRÁTICOS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projetos GitHub">
+  </a>
+</p>
 
 ## Tecnologias e ferramentas
 
