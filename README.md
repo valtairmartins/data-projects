@@ -31,7 +31,9 @@ Atualmente, também compartilho conhecimento como autor independente de artigos 
 
 **Da estratégia à inteligência de dados.**
 
-| ![Dimensão](https://img.shields.io/badge/DIMENS%C3%83O-0A66C2?style=for-the-badge) | ![Aplicação](https://img.shields.io/badge/APLICA%C3%87%C3%83O-0A66C2?style=for-the-badge) |
+<p align="center">
+  <img src="./tabela.svg" alt="Dimensão e Aplicação" width="100%">
+</p>
 | :--- | :--- |
 | **Governança de Dados** | Organização, qualidade, documentação, metadados e linhagem |
 | **Engenharia de Dados** | Ingestão, transformação, integração e processamento de dados |
