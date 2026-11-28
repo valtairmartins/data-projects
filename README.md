@@ -52,9 +52,10 @@ Autor independente de conteúdos técnicos sobre Engenharia, Análise e Ciência
 
 <p>
   <a href="https://dio.me/articles/da-engenharia-a-analise-e-ciencia-de-dados-e77656e49913">
-    <img src="https://img.shields.io/badge/DIO-ARTIGOS%20TÉCNICOS-8A2BE2?style=for-the-badge&logo=bookstack&logoColor=white" alt="Artigos técnicos DIO">
+    <img src="https://img.shields.io/badge/DIO-VER%20ARTIGOS%20TÉCNICOS%20%E2%86%92-6C3B9E?style=for-the-badge&logo=bookstack&logoColor=white" alt="Clique para ver os artigos técnicos">
   </a>
 </p>
+
 ### Projetos práticos — GitHub
 
 Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e soluções orientadas a problemas de negócio.
