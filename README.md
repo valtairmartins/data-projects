@@ -68,8 +68,7 @@ Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e
   <img src="https://img.shields.io/badge/Microsoft%20Fabric-742774?style=for-the-badge&logo=microsoftfabric&logoColor=white" alt="Microsoft Fabric">
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud">
-</p>
+  </p>
 
 ### Analytics, Ciência de Dados e Programação
 
@@ -79,11 +78,6 @@ Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
 </p>
 
-### Desenvolvimento e Ecossistema Tecnológico
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,angular,vue,bootstrap,css,java,js,ts,dotnet,mongodb,mysql,redis,nodejs,spring,python,nginx,aws,gcp,docker,kubernetes,go" alt="Tecnologias de desenvolvimento e infraestrutura">
-</p>
 
 ### Design e Prototipação
 
