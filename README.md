@@ -75,11 +75,7 @@ Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e
 
 <p>
   <img src="https://img.shields.io/badge/Data%20Governance-005CA9?style=for-the-badge" alt="Data Governance">
-  <img src="https://img.shields.io/badge/Data%20Quality-00A6A6?style=for-the-badge" alt="Data Quality">
-  <img src="https://img.shields.io/badge/Data%20Catalog-4479A1?style=for-the-badge" alt="Data Catalog">
-  <img src="https://img.shields.io/badge/Data%20Lineage-674EA7?style=for-the-badge" alt="Data Lineage">
-  <img src="https://img.shields.io/badge/Metadata%20Management-607D8B?style=for-the-badge" alt="Metadata Management">
-</p>
+ </p>
 
 ### Analytics, Ciência de Dados e Programação
 
