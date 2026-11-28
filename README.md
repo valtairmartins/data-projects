@@ -15,7 +15,7 @@
 
 ---
 
-## Perfil profissional
+## 🔹 Perfil profissional
 
 **Graduado em Análise e Desenvolvimento de Sistemas | Pós-graduado em Ciência de Dados e Inteligência Artificial | MBA em Inteligência de Dados Aplicada a Negócios.**
 
@@ -26,6 +26,16 @@ Minha atuação contempla diferentes etapas do ciclo de vida dos dados, desde a 
 Acredito que o verdadeiro valor dos dados não está apenas na tecnologia utilizada, mas na capacidade de identificar oportunidades, investigar problemas, gerar evidências e apoiar decisões que produzam resultados concretos para a organização.
 
 Atualmente, também compartilho conhecimento como autor independente de artigos técnicos publicados na DIO.
+
+### 🔹 Visão e Atuação
+
+| Dimensão | Aplicação |
+| :--- | :--- |
+| **Governança de Dados** | Organização, qualidade, documentação, metadados e linhagem |
+| **Engenharia de Dados** | Ingestão, transformação, integração e processamento de dados |
+| **Analytics e BI** | Indicadores, análises exploratórias, visualizações e inteligência de negócio |
+| **Ciência de Dados** | Estatística, inferência, identificação de padrões e modelagem preditiva |
+| **Inteligência Artificial** | Aplicação de técnicas inteligentes para análise e resolução de problemas |
 
 
 ## Portfólio e publicações
@@ -52,7 +62,7 @@ Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e
   </a>
 </p>
 
-## Tecnologias e ferramentas
+## 🔹 Tecnologias e ferramentas
 
 **Um ecossistema tecnológico integrado para transformar dados em soluções.**
 
