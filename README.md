@@ -114,7 +114,7 @@ Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e
 </p>
 
 <p align="center">
-  <a href="mailto:valtairtecnologia@gmail.com">Contato profissional</a>
+  <a href="https://wa.me/5551981966195">Contato profissional</a>
   &nbsp; | &nbsp;
   <a href="https://www.linkedin.com/in/valtairmartins/">LinkedIn</a>
   &nbsp; | &nbsp;
