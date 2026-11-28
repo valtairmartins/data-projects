@@ -54,7 +54,7 @@ Autor independente de conteúdos técnicos sobre Engenharia, Análise e Ciência
 
 Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e soluções orientadas a problemas de negócio.
 
-[**Explorar projetos e aplicações →**](https://github.com/valtairmartins/data-projects-/)
+[**Explorar projetos e aplicações →**](https://github.com/valtairmartins/)
 
 ## Tecnologias e ferramentas
 
@@ -67,8 +67,7 @@ Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e
   <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Data Factory">
   <img src="https://img.shields.io/badge/Microsoft%20Fabric-742774?style=for-the-badge&logo=microsoftfabric&logoColor=white" alt="Microsoft Fabric">
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
-  </p>
+   </p>
 
 ### Analytics, Ciência de Dados e Programação
 
