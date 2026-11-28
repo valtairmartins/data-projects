@@ -4,12 +4,13 @@
   <strong>DATA | ANALYTICS | ENGINEERING | SCIENCE</strong>
 </p>
 
+
 <p align="center">
-  <a href="mailto:valtairtecnologia@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=valtairtecnologia@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/✉%20EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/valtairmartins/">
+  <a href="https://www.linkedin.com/in/valtairmartins/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
