@@ -25,7 +25,8 @@ Acredito que o verdadeiro valor dos dados não está apenas na tecnologia utiliz
 
 Atualmente, também compartilho conhecimento como autor independente de artigos técnicos publicados na DIO.
 
-### 🔹 Visão e Atuação
+
+## 🔹 Visão e Atuação
 
 
 | Dimensão | Aplicação |
