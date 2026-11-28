@@ -2,8 +2,6 @@
 
 <p align="center">
   <strong>DATA | ANALYTICS | ENGINEERING | SCIENCE</strong>
-</p>
-
 
 <p align="center">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=valtairtecnologia@gmail.com" target="_blank" rel="noopener noreferrer">
@@ -14,6 +12,7 @@
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
+
 
 ---
 
