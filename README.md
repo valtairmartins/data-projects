@@ -13,8 +13,6 @@
 
 
 
----
-
 ## 🔹 Perfil profissional
 
 **Graduado em Análise e Desenvolvimento de Sistemas | Pós-graduado em Ciência de Dados e Inteligência Artificial | MBA em Inteligência de Dados Aplicada a Negócios.**
