@@ -31,13 +31,13 @@ Atualmente, também compartilho conhecimento como autor independente de artigos 
 
 **Da estratégia à inteligência de dados.**
 
-| Dimensão | Aplicação |
-|---|---|
-| Governança de Dados | Organização, qualidade, documentação, metadados e linhagem |
-| Engenharia de Dados | Ingestão, transformação, integração e processamento de dados |
-| Analytics e BI | Indicadores, análises exploratórias, visualizações e inteligência de negócio |
-| Ciência de Dados | Estatística, inferência, identificação de padrões e modelagem preditiva |
-| Inteligência Artificial | Aplicação de técnicas inteligentes para análise e resolução de problemas |
+| ![Dimensão](https://img.shields.io/badge/DIMENS%C3%83O-0A66C2?style=for-the-badge) | ![Aplicação](https://img.shields.io/badge/APLICA%C3%87%C3%83O-0A66C2?style=for-the-badge) |
+| :--- | :--- |
+| **Governança de Dados** | Organização, qualidade, documentação, metadados e linhagem |
+| **Engenharia de Dados** | Ingestão, transformação, integração e processamento de dados |
+| **Analytics e BI** | Indicadores, análises exploratórias, visualizações e inteligência de negócio |
+| **Ciência de Dados** | Estatística, inferência, identificação de padrões e modelagem preditiva |
+| **Inteligência Artificial** | Aplicação de técnicas inteligentes para análise e resolução de problemas |
 
 
 ## Portfólio e publicações
