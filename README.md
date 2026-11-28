@@ -1,4 +1,4 @@
-<h1 align="center">Valtair Martins de Oliveira</h1>
+<h1 align="center">Valtair Martins</h1>
 
 <p align="center">
   <strong>DATA | ANALYTICS | ENGINEERING | SCIENCE</strong>
@@ -17,11 +17,7 @@
 
 **Graduado em Análise e Desenvolvimento de Sistemas | Pós-graduado em Ciência de Dados e Inteligência Artificial | MBA em Inteligência de Dados Aplicada a Negócios.**
 
-Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, conectando conhecimento tecnológico, visão analítica e compreensão dos desafios de negócio.
-
-Minha atuação contempla diferentes etapas do ciclo de vida dos dados, desde a **Governança e Engenharia de Dados até Analytics e Ciência de Dados**, com foco na construção de soluções capazes de transformar informações em conhecimento estratégico.
-
-Acredito que o verdadeiro valor dos dados não está apenas na tecnologia utilizada, mas na capacidade de identificar oportunidades, investigar problemas, gerar evidências e apoiar decisões que produzam resultados concretos para a organização.
+Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, conectando conhecimento tecnológico, visão analítica e compreensão dos desafios de negócios.
 
 Atualmente, também compartilho conhecimento como autor independente de artigos técnicos publicados na DIO.
 
