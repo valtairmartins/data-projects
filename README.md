@@ -41,9 +41,6 @@ Atualmente, também compartilho conhecimento como autor independente de artigos 
 | Ciência de Dados | Estatística, inferência, identificação de padrões e modelagem preditiva |
 | Inteligência Artificial | Aplicação de técnicas inteligentes para análise e resolução de problemas |
 
-<p align="center">
-  <img src="assets/banner-meio.png" width="100%" alt="Data & Technology">
-</p>
 
 ## Portfólio e publicações
 
