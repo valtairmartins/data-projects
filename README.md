@@ -62,7 +62,7 @@ Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e
 
 <p>
   <a href="https://github.com/valtairmartins/">
-    <img src="https://img.shields.io/badge/GITHUB-PROJETOS%20PRÁTICOS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projetos GitHub">
+    <img src="https://img.shields.io/badge/GITHUB-EXPLORAR%20PROJETOS%20%E2%86%92-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Clique para explorar os projetos">
   </a>
 </p>
 
