@@ -15,9 +15,9 @@
 
 ## 🔹 Perfil profissional
 
-**Graduado em Análise e Desenvolvimento de Sistemas | Pós-graduado em Ciência de Dados e Inteligência Artificial | MBA em Inteligência de Dados Aplicada a Negócios.**
+**Pós-graduado em Ciência de Dados e Inteligência Artificial | MBA em Inteligência de Dados Aplicada a Negócios.**
 
-Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, conectando conhecimento tecnológico, visão analítica e compreensão dos desafios de negócios.
+Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, conectando conhecimento tecnológico, visão analítica e compreensão dos desafios de negócio.
 
 Atualmente, também compartilho conhecimento como autor independente de artigos técnicos publicados na DIO.
 
