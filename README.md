@@ -21,11 +21,11 @@ Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, inte
 
 ## 1. Análise Estratégica da Inadimplência Habitacional — CAIXA
 
-Desenvolvi um estudo para identificar e quantificar os fatores contratuais e macroeconômicos associados à inadimplência, além de projetar o comportamento da carteira habitacional para os seis meses seguintes.
+Estudo técnico desenvolvido no contexto de uma seleção interna para Cientista de Dados Sênior, com o objetivo de identificar fatores contratuais e macroeconômicos associados à inadimplência habitacional e projetar o comportamento da carteira para os seis meses seguintes.
 
-Integrei inferência estatística e modelos de séries temporais (SARIMAX), traduzindo variáveis de crédito e indicadores econômicos em evidências para gestão de riscos.
+Apliquei análise exploratória, inferência estatística e métodos econométricos, incluindo modelagem de séries temporais (SARIMAX), integrando variáveis de crédito e indicadores macroeconômicos para investigar relações, identificar padrões e projetar tendências da inadimplência.
 
-**Resultado:** Transformei dados em inteligência executiva, identificando fatores críticos de exposição e propondo ações para preservar a sustentabilidade financeira e orientar decisões estratégicas da carteira.
+Resultado: Produzi evidências analíticas sobre fatores associados ao risco e cenários futuros da carteira, propondo subsídios para apoiar a gestão de riscos e a tomada de decisão.
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/inadimplencia_habitacao)
 
@@ -55,14 +55,13 @@ Estruturei a abordagem considerando capacidade preditiva, segmentação de risco
 
 ---
 
-## 4. Desafio Técnico Integrado — Análise de Dados e Business Intelligence | CAIXA
+## 4. Desafio Técnico Integrado — Análise de Dados | CAIXA
 
-Resolvi, em uma única sessão de 3 horas, cinco desafios técnicos envolvendo experiência do cliente, indicadores de desempenho, análise de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
+Etapa técnica de uma seleção interna para Analista de Dados Sênior, composta por cinco desafios realizados em uma única sessão online de três horas, via Microsoft Teams, abrangendo experiência do cliente, indicadores de desempenho, análise de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
 
-Apliquei técnicas de análise exploratória, tratamento de dados, agregações, funções de janela e preparação de variáveis para modelos preditivos.
+Apliquei técnicas de análise exploratória, tratamento de dados, agregações, funções de janela em SQL e preparação de variáveis para modelos preditivos.
 
-**Resultado:** Demonstrei capacidade de integrar diferentes competências analíticas, transformando problemas de negócio em soluções orientadas a dados, com agilidade, consistência técnica e visão estratégica.
-
+Resultado: Demonstrei capacidade de integrar diferentes competências analíticas, traduzindo problemas de negócio em soluções orientadas a dados, com agilidade, consistência técnica e visão estratégica.
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/desafios_tecnicos)
 
 ---
