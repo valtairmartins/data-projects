@@ -1,9 +1,8 @@
-<h1 align="center">Valtair Martins</h1>
+# Valtair Martins
 
 <p align="center">
-  <strong>DATA | ANALYTICS | ENGINEERING | SCIENCE</strong>
-
-
+  <strong>Data Engineering | Data Analytics | Data Science</strong>
+</p>
 
 <p align="center">
   <a href="mailto:valtairtecnologia@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -11,18 +10,11 @@
   <a href="https://www.linkedin.com/in/valtairmartins/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-
-
 ## 🔹 Perfil profissional
 
 **Pós-graduado em Ciência de Dados e Inteligência Artificial | MBA em Inteligência de Dados Aplicada a Negócios.**
 
-Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, conectando conhecimento tecnológico, visão analítica e compreensão dos desafios de negócio.
-
-
-
-
-
+Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, integrando Engenharia de Dados, Análise de Dados e Ciência de Dados. Minha atuação conecta conhecimento tecnológico, pensamento analítico e visão de negócio para transformar dados em informações relevantes e apoiar decisões estratégicas.
 
 # 📊 Projetos em Análise de Dados, Business Intelligence e Ciência de Dados
 
@@ -38,19 +30,7 @@ Integrei inferência estatística e modelos de séries temporais (SARIMAX), trad
 
 ---
 
-## 2. Desafio Técnico Integrado — Análise de Dados e Business Intelligence | CAIXA
-
-Resolvi, em uma única sessão de 3 horas, cinco desafios técnicos envolvendo experiência do cliente, indicadores de desempenho, análise de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
-
-Apliquei técnicas de análise exploratória, tratamento de dados, agregações, funções de janela e preparação de variáveis para modelos preditivos.
-
-**Resultado:** Demonstrei capacidade de integrar diferentes competências analíticas, transformando problemas de negócio em soluções orientadas a dados, com agilidade, consistência técnica e visão estratégica.
-
-🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/desafios_tecnicos)
-
----
-
-## 3. Investigação de Padrões Sazonais — CXSE3
+## 2. Investigação de Padrões Sazonais — CXSE3 | CAIXA SEGURIDADE
 
 Desenvolvi uma análise orientada a evidências para identificar potenciais oportunidades de investimento, combinando séries históricas, análise exploratória e inferência estatística.
 
@@ -62,7 +42,7 @@ Apliquei testes de Welch e correção de Holm-Bonferroni para validar hipóteses
 
 ---
 
-## 4. Análise Preditiva de Crédito — Lending Club
+## 3. Análise Preditiva de Crédito — Lending Club | CAIXAVERSO
 
 Desenvolvi uma solução analítica para antecipar riscos de inadimplência e apoiar decisões estratégicas na gestão de carteiras de crédito, utilizando dados históricos e Machine Learning.
 
@@ -74,7 +54,31 @@ Estruturei a abordagem considerando capacidade preditiva, segmentação de risco
 
 ---
 
-## 5. Otimização de Receita e Ocupação — Airbnb Nova York
+## 4. Desafio Técnico Integrado — Análise de Dados e Business Intelligence | CAIXA
+
+Resolvi, em uma única sessão de 3 horas, cinco desafios técnicos envolvendo experiência do cliente, indicadores de desempenho, análise de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
+
+Apliquei técnicas de análise exploratória, tratamento de dados, agregações, funções de janela e preparação de variáveis para modelos preditivos.
+
+**Resultado:** Demonstrei capacidade de integrar diferentes competências analíticas, transformando problemas de negócio em soluções orientadas a dados, com agilidade, consistência técnica e visão estratégica.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/desafios_tecnicos)
+
+---
+
+## 5. Inteligência Estratégica em Contratos Públicos — BNDES
+
+Atuei como mentor de uma equipe multidisciplinar em competição nacional, contribuindo para a estruturação da abordagem analítica de uma carteira superior a R$ 400 bilhões em contratos e licitações públicas.
+
+Em colaboração com a equipe, utilizamos Python e Power BI para identificar padrões de contratação, concentração de recursos e potenciais riscos sob as perspectivas de governança e gestão.
+
+**Resultado:** Projeto finalista em competição nacional, com aplicação de análise de dados para transformar milhares de registros em inteligência executiva e apoiar decisões estratégicas na gestão de recursos públicos.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/dsa)
+
+---
+
+## 6. Otimização de Receita e Ocupação — Airbnb Nova York | CAIXAVERSO
 
 Desenvolvi uma análise estratégica para identificar fatores determinantes da rentabilidade, ocupação e satisfação dos hóspedes, integrando variáveis geográficas, comerciais e comportamentais.
 
@@ -83,18 +87,6 @@ Apliquei análise exploratória e tratamento de dados para identificar oportunid
 **Resultado:** Transformei dados de mercado em recomendações estratégicas para otimização de preços, segmentação geográfica, ativação de imóveis e geração de vantagem competitiva.
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixaverso/Airbnb_EDA)
-
----
-
-## 6. Inteligência Estratégica em Contratos Públicos — BNDES
-
-Atuei como mentor de uma equipe multidisciplinar em competição nacional, conduzindo a abordagem analítica de uma carteira superior a R$ 400 bilhões em contratos e licitações públicas.
-
-Utilizamos Python e Power BI para identificar padrões de contratação, concentração de recursos e potenciais riscos sob a ótica de governança e gestão.
-
-**Resultado:** Projeto finalista em competição nacional, transformando milhares de registros em inteligência executiva para apoiar decisões estratégicas e a gestão de recursos.
-
-🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/dsa)
 
 ---
 
@@ -111,7 +103,8 @@ Autor independente de conteúdos técnicos na plataforma DIO, abordando Engenhar
 
 ### 2. Engenharia de Dados (Data Engineering)
 
-- [Arquitetura Moderna de Dados no Azure](https://dio.me/articles/arquitetura-moderna-de-dados-no-azure-a5156e1cedb2)  
+- [Arquitetura Moderna de Dados no Azure](https://dio.me/articles/arquitetura-moderna-de-dados-no-azure-a5156e1cedb2)
+
   *Ingestão, processamento, automação e governança com Azure Data Factory, Databricks, Fabric e Azure DevOps.*
 
 ### 3. Análise de Dados (Data Analytics)
@@ -120,7 +113,8 @@ Autor independente de conteúdos técnicos na plataforma DIO, abordando Engenhar
 - [Engenharia de Atributos: Transformando Dados em Inteligência para o Negócio](https://dio.me/articles/engenharia-de-atributos-transformando-dados-em-inteligencia-para-o-negocio-31eb513921c2)
 - [Da Hipótese de Negócio à Análise Exploratória: Um Exemplo Prático](https://dio.me/articles/da-hipotese-de-negocio-a-analise-exploratoria-um-exemplo-pratico-e017da8f28d0)
 - [Da Estratégia à Ação: Inteligência de Negócios na Prática](https://dio.me/articles/da-estrategia-a-acao-inteligencia-de-negocios-na-pratica-d2dc3c5d8a15)
-- [Análise de Dados Orientada ao Negócio](https://dio.me/articles/analise-de-dados-orientada-ao-negocio-ea23766324de)  
+- [Análise de Dados Orientada ao Negócio](https://dio.me/articles/analise-de-dados-orientada-ao-negocio-ea23766324de)
+
   *Abordagem das etapas de uma análise de dados.*
 
 ---
@@ -136,10 +130,9 @@ Autor independente de conteúdos técnicos na plataforma DIO, abordando Engenhar
   <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Data Factory">
   <img src="https://img.shields.io/badge/Microsoft%20Fabric-742774?style=for-the-badge&logo=microsoftfabric&logoColor=white" alt="Microsoft Fabric">
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure">
-   </p>
+</p>
 
 ### Governança, Qualidade e Gestão de Dados
-
 
 <p>
   <img src="https://img.shields.io/badge/Data%20Governance-005CA9?style=for-the-badge" alt="Data Governance">
@@ -150,15 +143,19 @@ Autor independente de conteúdos técnicos na plataforma DIO, abordando Engenhar
   <img src="https://img.shields.io/badge/Metadata%20Management-607D8B?style=for-the-badge" alt="Metadata Management">
 </p>
 
-
 ### Analytics, Ciência de Dados e Programação
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Statistical%20Analysis-005CA9?style=for-the-badge" alt="Statistical Analysis">
+  <img src="https://img.shields.io/badge/Machine%20Learning-00A6A6?style=for-the-badge" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Time%20Series%20Analysis-4479A1?style=for-the-badge" alt="Time Series Analysis">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
 </p>
-
 
 ### Design e Prototipação
 
