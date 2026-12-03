@@ -21,7 +21,7 @@ Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, inte
 
 ## 1. Análise Estratégica da Inadimplência Habitacional — CAIXA
 
-Estudo técnico desenvolvido no contexto de uma seleção interna para Cientista de Dados Sênior, com o objetivo de identificar fatores contratuais e macroeconômicos associados à inadimplência habitacional e projetar o comportamento da carteira para os seis meses seguintes.
+Estudo técnico desenvolvido no contexto de uma seleção interna para Cientista de Dados Sênior, avaliado por banca técnica, com pontuação superior a 65 pontos, acima da nota de referência de 60 pontos estabelecida para o nível Sênior no programa Talentos Digitais.
 
 Apliquei análise exploratória, inferência estatística e métodos econométricos, incluindo modelagem de séries temporais (SARIMAX), integrando variáveis de crédito e indicadores macroeconômicos para investigar relações, identificar padrões e projetar tendências da inadimplência.
 
@@ -57,11 +57,9 @@ Estruturei a abordagem considerando capacidade preditiva, segmentação de risco
 
 ## 4. Desafio Técnico Integrado — Análise de Dados | CAIXA
 
-Etapa técnica de uma seleção interna para Analista de Dados Sênior, composta por cinco desafios realizados em uma única sessão online de três horas, via Microsoft Teams, abrangendo experiência do cliente, indicadores de desempenho, análise de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
+Etapa técnica de uma seleção interna para Analista de Dados Sênior, composta por cinco desafios realizados em uma única sessão online de três horas, via Microsoft Teams, com avaliação por banca técnica. Os desafios abrangeram experiência do cliente, indicadores de desempenho, análise de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
 
-Apliquei técnicas de análise exploratória, tratamento de dados, agregações, funções de janela em SQL e preparação de variáveis para modelos preditivos.
-
-Resultado: Demonstrei capacidade de integrar diferentes competências analíticas, traduzindo problemas de negócio em soluções orientadas a dados, com agilidade, consistência técnica e visão estratégica.
+**Resultado: Aprovado na etapa técnica**, demonstrando capacidade de integrar diferentes competências analíticas, resolver problemas de negócio e aplicar conhecimentos técnicos com agilidade e consistência.
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/desafios_tecnicos)
 
 ---
