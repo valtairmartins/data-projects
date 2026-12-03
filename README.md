@@ -92,7 +92,7 @@ Apliquei análise exploratória e tratamento de dados para identificar oportunid
 ---
 
 
-# ✧ Produção Técnica e Compartilhamento de Conhecimento
+# 📖 Produção Técnica e Compartilhamento de Conhecimento
 
 Autor independente de conteúdos técnicos na plataforma DIO, abordando Engenharia, Análise e Ciência de Dados, com foco em metodologias, aplicações práticas e soluções orientadas ao negócio.
 
