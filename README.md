@@ -20,41 +20,110 @@
 Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, conectando conhecimento tecnológico, visão analítica e compreensão dos desafios de negócio.
 
 
-## 🔹 Visão e Atuação
 
 
-| Dimensão | Aplicação |
-| :--- | :--- |
-| **Governança de Dados** | Organização, qualidade, documentação, metadados e linhagem |
-| **Engenharia de Dados** | Ingestão, transformação, integração e processamento de dados |
-| **Analytics e BI** | Indicadores, análises exploratórias, visualizações e inteligência de negócio |
-| **Ciência de Dados** | Estatística, inferência, identificação de padrões e modelagem preditiva |
-| **Inteligência Artificial** | Aplicação de técnicas inteligentes para análise e resolução de problemas |
 
 
-## 🔹 Portfólio e publicações
+# 📊 Projetos em Análise de Dados, Business Intelligence e Ciência de Dados
 
-**Conhecimento aplicado, projetos práticos e produção técnica.**
+## 1. Análise Estratégica da Inadimplência Habitacional — CAIXA
 
-### Artigos técnicos — DIO
+Desenvolvi um estudo para identificar e quantificar os fatores contratuais e macroeconômicos associados à inadimplência, além de projetar o comportamento da carteira habitacional para os seis meses seguintes.
 
-Autor independente de conteúdos técnicos sobre Engenharia, Análise e Ciência de Dados, compartilhando conhecimentos, metodologias e aplicações práticas.
+Integrei inferência estatística e modelos de séries temporais (SARIMAX), traduzindo variáveis de crédito e indicadores econômicos em evidências para gestão de riscos.
 
-<p>
-  <a href="https://dio.me/articles/da-engenharia-a-analise-e-ciencia-de-dados-e77656e49913">
-    <img src="https://img.shields.io/badge/DIO-VER%20ARTIGOS%20TÉCNICOS%20%E2%86%92-6C3B9E?style=for-the-badge&logo=bookstack&logoColor=white" alt="Clique para ver os artigos técnicos">
-  </a>
-</p>
+**Resultado:** Transformei dados em inteligência executiva, identificando fatores críticos de exposição e propondo ações para preservar a sustentabilidade financeira e orientar decisões estratégicas da carteira.
 
-### Projetos práticos — GitHub
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/inadimplencia_habitacao)
 
-Desenvolvimento de projetos que integram tecnologias, metodologias analíticas e soluções orientadas a problemas de negócio.
+---
 
-<p>
-  <a href="https://github.com/valtairmartins/">
-    <img src="https://img.shields.io/badge/GITHUB-EXPLORAR%20PROJETOS%20%E2%86%92-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Clique para explorar os projetos">
-  </a>
-</p>
+## 2. Desafio Técnico Integrado — Análise de Dados e Business Intelligence | CAIXA
+
+Resolvi, em uma única sessão de 3 horas, cinco desafios técnicos envolvendo experiência do cliente, indicadores de desempenho, análise de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
+
+Apliquei técnicas de análise exploratória, tratamento de dados, agregações, funções de janela e preparação de variáveis para modelos preditivos.
+
+**Resultado:** Demonstrei capacidade de integrar diferentes competências analíticas, transformando problemas de negócio em soluções orientadas a dados, com agilidade, consistência técnica e visão estratégica.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/desafios_tecnicos)
+
+---
+
+## 3. Investigação de Padrões Sazonais — CXSE3
+
+Desenvolvi uma análise orientada a evidências para identificar potenciais oportunidades de investimento, combinando séries históricas, análise exploratória e inferência estatística.
+
+Apliquei testes de Welch e correção de Holm-Bonferroni para validar hipóteses e controlar falsos positivos, demonstrando que sazonalidade isolada não constitui sinal estatisticamente confiável.
+
+**Resultado:** Transformei uma hipótese de mercado em inteligência analítica, identificando limitações e direcionando a evolução para um modelo multifatorial de apoio à decisão.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_seguridade)
+
+---
+
+## 4. Análise Preditiva de Crédito — Lending Club
+
+Desenvolvi uma solução analítica para antecipar riscos de inadimplência e apoiar decisões estratégicas na gestão de carteiras de crédito, utilizando dados históricos e Machine Learning.
+
+Estruturei a abordagem considerando capacidade preditiva, segmentação de risco, precificação e governança dos dados.
+
+**Resultado:** Transformei dados históricos em inteligência preditiva para apoiar decisões de crédito, proteger o capital e promover rentabilidade sustentável.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixaverso/ML_Lending_Club)
+
+---
+
+## 5. Otimização de Receita e Ocupação — Airbnb Nova York
+
+Desenvolvi uma análise estratégica para identificar fatores determinantes da rentabilidade, ocupação e satisfação dos hóspedes, integrando variáveis geográficas, comerciais e comportamentais.
+
+Apliquei análise exploratória e tratamento de dados para identificar oportunidades de receita, imóveis subutilizados e riscos operacionais.
+
+**Resultado:** Transformei dados de mercado em recomendações estratégicas para otimização de preços, segmentação geográfica, ativação de imóveis e geração de vantagem competitiva.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixaverso/Airbnb_EDA)
+
+---
+
+## 6. Inteligência Estratégica em Contratos Públicos — BNDES
+
+Atuei como mentor de uma equipe multidisciplinar em competição nacional, conduzindo a abordagem analítica de uma carteira superior a R$ 400 bilhões em contratos e licitações públicas.
+
+Utilizamos Python e Power BI para identificar padrões de contratação, concentração de recursos e potenciais riscos sob a ótica de governança e gestão.
+
+**Resultado:** Projeto finalista em competição nacional, transformando milhares de registros em inteligência executiva para apoiar decisões estratégicas e a gestão de recursos.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/dsa)
+
+---
+
+# 📚 Produção Técnica e Compartilhamento de Conhecimento
+
+Autor independente de conteúdos técnicos na plataforma DIO, abordando Engenharia, Análise e Ciência de Dados, com foco em metodologias, aplicações práticas e soluções orientadas ao negócio.
+
+**🔗 [Acessar índice completo de artigos técnicos — DIO](https://www.dio.me/articles/da-engenharia-a-analise-e-ciencia-de-dados-e77656e49913)**
+
+### 1. Ciência de Dados (Data Science)
+
+- [Machine Learning: Pipeline Completo para Modelos Robustos](https://dio.me/articles/machine-learning-pipeline-completo-para-modelos-robustos-443b9df22697)
+- [Engenharia Estatística e Econométrica Aplicada ao Risco de Crédito](https://dio.me/articles/engenharia-estatistica-e-econometrica-aplicada-ao-risco-de-credito-7397271a56dd)
+
+### 2. Engenharia de Dados (Data Engineering)
+
+- [Arquitetura Moderna de Dados no Azure](https://dio.me/articles/arquitetura-moderna-de-dados-no-azure-a5156e1cedb2)  
+  *Ingestão, processamento, automação e governança com Azure Data Factory, Databricks, Fabric e Azure DevOps.*
+
+### 3. Análise de Dados (Data Analytics)
+
+- [SQL Analytics na Prática: Transformando Dados em Inteligência de Negócio](https://dio.me/articles/sql-analytics-na-pratica-transformando-dados-em-inteligencia-de-negocio-0ee33b80e192)
+- [Engenharia de Atributos: Transformando Dados em Inteligência para o Negócio](https://dio.me/articles/engenharia-de-atributos-transformando-dados-em-inteligencia-para-o-negocio-31eb513921c2)
+- [Da Hipótese de Negócio à Análise Exploratória: Um Exemplo Prático](https://dio.me/articles/da-hipotese-de-negocio-a-analise-exploratoria-um-exemplo-pratico-e017da8f28d0)
+- [Da Estratégia à Ação: Inteligência de Negócios na Prática](https://dio.me/articles/da-estrategia-a-acao-inteligencia-de-negocios-na-pratica-d2dc3c5d8a15)
+- [Análise de Dados Orientada ao Negócio](https://dio.me/articles/analise-de-dados-orientada-ao-negocio-ea23766324de)  
+  *Abordagem das etapas de uma análise de dados.*
+
+---
 
 ## 🔹 Tecnologias e ferramentas
 
