@@ -12,11 +12,12 @@
 
 ## 🔹 Perfil profissional
 
-**Pós-graduado em Ciência de Dados e Inteligência Artificial | MBA em Inteligência de Dados Aplicada a Negócios.**
+**Analista de Sistemas | Pós-graduado em Ciência de Dados e Inteligência Artificial | MBA em Inteligência de Dados Aplicada a Negócios.**
 
 Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, integrando Engenharia de Dados, Análise de Dados e Ciência de Dados. Minha atuação conecta conhecimento tecnológico, pensamento analítico e visão de negócio para transformar dados em informações relevantes e apoiar decisões estratégicas.
 
-# 📊 Projetos em Análise de Dados, Business Intelligence e Ciência de Dados
+
+# 📊 Projetos 
 
 ## 1. Análise Estratégica da Inadimplência Habitacional — CAIXA
 
@@ -89,6 +90,7 @@ Apliquei análise exploratória e tratamento de dados para identificar oportunid
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixaverso/Airbnb_EDA)
 
 ---
+
 
 # 📚 Produção Técnica e Compartilhamento de Conhecimento
 
