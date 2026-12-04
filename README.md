@@ -31,7 +31,20 @@ Resultado: Produzi evidências analíticas sobre fatores associados ao risco e c
 
 ---
 
-## 2. Investigação de Padrões Sazonais — CXSE3 | CAIXA SEGURIDADE
+## 2. Inteligência Analítica em Fundos de Previdência — CAIXA | CAIXA VIDA E PREVIDÊNCIA
+
+Desenvolvi uma solução analítica a partir de uma necessidade identificada junto à equipe de varejo de uma agência da CAIXA: tornar mais ágil a consulta e a comparação de fundos de previdência, contribuindo para qualificar o atendimento, aprimorar a experiência do cliente e otimizar o fluxo operacional.
+
+Estruturei a análise de 93 fundos de previdência, utilizando indicadores de desempenho, aceleração e eficiência relativa, além de uma pontuação composta para classificação por categoria e no ranking geral, com níveis Ouro, Prata e Bronze.
+
+**Resultado:** Transformei dados de mercado em inteligência comparativa, facilitando a identificação de fundos de destaque e oferecendo subsídios à equipe para agilizar consultas, apoiar a atuação comercial e potencialmente contribuir para a redução de filas e a melhoria da experiência do cliente.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_seguridade)
+
+
+---
+
+## 3. Investigação de Padrões Sazonais — CXSE3 | CAIXA SEGURIDADE
 
 Desenvolvi uma análise orientada a evidências para identificar potenciais oportunidades de investimento, combinando séries históricas, análise exploratória e inferência estatística.
 
@@ -43,7 +56,7 @@ Apliquei testes de Welch e correção de Holm-Bonferroni para validar hipóteses
 
 ---
 
-## 3. Análise Preditiva de Crédito — Lending Club | CAIXAVERSO
+## 4. Análise Preditiva de Crédito — Lending Club | CAIXAVERSO
 
 Desenvolvi uma solução analítica para antecipar riscos de inadimplência e apoiar decisões estratégicas na gestão de carteiras de crédito, utilizando dados históricos e Machine Learning.
 
@@ -55,7 +68,7 @@ Estruturei a abordagem considerando capacidade preditiva, segmentação de risco
 
 ---
 
-## 4. Desafio Técnico Integrado — Análise de Dados | CAIXA
+## 5. Desafio Técnico Integrado — Análise de Dados | CAIXA
 
 Etapa técnica de uma seleção interna para Analista de Dados Sênior, composta por cinco desafios realizados em uma única sessão online de três horas, via Microsoft Teams, com avaliação por banca técnica. Os desafios abrangeram experiência do cliente, indicadores de desempenho, análise de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
 
@@ -65,7 +78,7 @@ Etapa técnica de uma seleção interna para Analista de Dados Sênior, composta
 
 ---
 
-## 5. Inteligência Estratégica em Contratos Públicos — BNDES
+## 6. Inteligência Estratégica em Contratos Públicos — BNDES
 
 Atuei como mentor de uma equipe multidisciplinar em competição nacional, contribuindo para a estruturação da abordagem analítica de uma carteira superior a R$ 400 bilhões em contratos e licitações públicas.
 
@@ -77,7 +90,7 @@ Em colaboração com a equipe, utilizamos Python e Power BI para identificar pad
 
 ---
 
-## 6. Otimização de Receita e Ocupação — Airbnb Nova York | CAIXAVERSO
+## 7. Otimização de Receita e Ocupação — Airbnb Nova York | CAIXAVERSO
 
 Desenvolvi uma análise estratégica para identificar fatores determinantes da rentabilidade, ocupação e satisfação dos hóspedes, integrando variáveis geográficas, comerciais e comportamentais.
 
