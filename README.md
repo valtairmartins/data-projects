@@ -38,7 +38,7 @@ Solução: Aplicação de análise exploratória, inferência estatística, mét
 
 Problema: Agilizar a consulta e comparação de 93 fundos para a equipe comercial de varejo.
 
-Solução: Criação de score composto e ranking (Diamante a Bronze) baseado em desempenho, tração e eficiência.
+Solução: Criação de score composto e ranking (Diamante a Bronze) baseado em desempenho, atratividade e eficiência.
 
 **Resultado:** Suporte direto ao atendimento, agilidade nas consultas e potencial redução de filas nas agências.
 
@@ -79,6 +79,7 @@ Problema: Etapa eliminatória de seleção interna para Analista de Dados Sênio
 Solução: Resolução integrada de problemas envolvendo experiência do cliente, definição de KPIs, manipulação de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
 
 **Impacto:** Aprovado pela banca técnica, comprovando agilidade analítica e domínio ponta a ponta para resolver problemas de negócio.
+
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/desafios_tecnicos)
 
 ---
