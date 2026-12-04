@@ -135,6 +135,7 @@ Autor independente de conteúdos técnicos na plataforma DIO, abordando Engenhar
 
 ### 3. Análise de Dados (Data Analytics)
 
+- [Do Dado Bruto à Decisão Estratégica: Engenharia e Boas Práticas no Power BI](https://dio.me/articles/do-dado-bruto-a-decisao-estrategica-engenharia-e-boas-praticas-no-power-bi-2c6e97937fca)
 - [SQL Analytics na Prática: Transformando Dados em Inteligência de Negócio](https://dio.me/articles/sql-analytics-na-pratica-transformando-dados-em-inteligencia-de-negocio-0ee33b80e192)
 - [Engenharia de Atributos: Transformando Dados em Inteligência para o Negócio](https://dio.me/articles/engenharia-de-atributos-transformando-dados-em-inteligencia-para-o-negocio-31eb513921c2)
 - [Da Hipótese de Negócio à Análise Exploratória: Um Exemplo Prático](https://dio.me/articles/da-hipotese-de-negocio-a-analise-exploratoria-um-exemplo-pratico-e017da8f28d0)
