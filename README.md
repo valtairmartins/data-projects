@@ -35,7 +35,7 @@ Resultado: Produzi evidências analíticas sobre fatores associados ao risco e c
 
 Desenvolvi uma solução analítica a partir de uma necessidade identificada junto à equipe de varejo de uma agência da CAIXA: tornar mais ágil a consulta e a comparação de fundos de previdência, contribuindo para qualificar o atendimento, aprimorar a experiência do cliente e otimizar o fluxo operacional.
 
-Estruturei a análise de 93 fundos de previdência, utilizando indicadores de desempenho, aceleração e eficiência relativa, além de uma pontuação composta para classificação por categoria e no ranking geral, com níveis Ouro, Prata e Bronze.
+Estruturei a análise de 93 fundos de previdência, utilizando indicadores de desempenho, aceleração e eficiência relativa, além de uma pontuação composta para classificação por categoria e no ranking geral, com níveis Diamante, Ouro, Prata e Bronze.
 
 **Resultado:** Transformei dados de mercado em inteligência comparativa, facilitando a identificação de fundos de destaque e oferecendo subsídios à equipe para agilizar consultas, apoiar a atuação comercial e potencialmente contribuir para a redução de filas e a melhoria da experiência do cliente.
 
