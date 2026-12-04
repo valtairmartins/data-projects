@@ -28,7 +28,7 @@ Problema: Estudo técnico desenvolvido em seleção interna para Cientista de Da
 
 Solução: Aplicação de análise exploratória, inferência estatística, métodos econométricos e modelagem de séries temporais (SARIMAX) integrando dados de crédito e indicadores macroeconômicos.
 
-**Impacto:** Pontuação superior a 65 pontos (acima da nota de corte de 60 pontos estabelecida para o nível Sênior no programa Talentos Digitais), produzindo evidências analíticas para a gestão de riscos.
+**Impacto:** Pontuação atribuida pela banca ténica superior a 65 pontos (acima da nota de corte de 60 pontos estabelecida para o nível Sênior no programa Talentos Digitais), produzindo evidências analíticas para a gestão de riscos.
 
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/inadimplencia_habitacao)
