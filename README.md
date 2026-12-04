@@ -21,11 +21,12 @@ Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, inte
 
 ## 1. Análise Estratégica da Inadimplência Habitacional — CAIXA
 
-Estudo técnico desenvolvido no contexto de uma seleção interna para Cientista de Dados Sênior, avaliado por banca técnica, com pontuação superior a 65 pontos, acima da nota de referência de 60 pontos  estabelecida para o nível Sênior no programa Talentos Digitais.
+Problema: Estudo técnico desenvolvido em seleção interna para Cientista de Dados Sênior para modelar e prever riscos em carteiras de crédito imobiliário.
 
-Apliquei análise exploratória, inferência estatística e métodos econométricos, incluindo modelagem de séries temporais (SARIMAX), integrando variáveis de crédito e indicadores macroeconômicos para investigar relações, identificar padrões e projetar tendências da inadimplência.
+Solução: Aplicação de análise exploratória, inferência estatística, métodos econométricos e modelagem de séries temporais (SARIMAX) integrando dados de crédito e indicadores macroeconômicos.
 
-Resultado: Produzi evidências analíticas sobre fatores associados ao risco e cenários futuros da carteira, propondo subsídios para apoiar a gestão de riscos e a tomada de decisão.
+**Impacto**: Pontuação superior a 65 pontos (acima da nota de corte de 60 pontos estabelecida para o nível Sênior no programa Talentos Digitais), produzindo evidências analíticas para a gestão de riscos.
+
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/inadimplencia_habitacao)
 
@@ -33,11 +34,13 @@ Resultado: Produzi evidências analíticas sobre fatores associados ao risco e c
 
 ## 2. Inteligência Analítica em Fundos de Previdência — CAIXA | CAIXA VIDA E PREVIDÊNCIA
 
-Desenvolvi uma solução analítica a partir de uma necessidade identificada junto à equipe de varejo de uma agência da CAIXA: tornar mais ágil a consulta e a comparação de fundos de previdência, contribuindo para qualificar o atendimento, aprimorar a experiência do cliente e otimizar o fluxo operacional.
 
-Estruturei a análise de 93 fundos de previdência, utilizando indicadores de desempenho, aceleração e eficiência relativa, além de uma pontuação composta para classificação por categoria e no ranking geral, com níveis Diamante, Ouro, Prata e Bronze.
+Problema: Agilizar a consulta e comparação de 93 fundos para a equipe comercial de varejo.
 
-**Resultado:** Transformei dados de mercado em inteligência comparativa, facilitando a identificação de fundos de destaque e oferecendo subsídios à equipe para agilizar consultas, apoiar a atuação comercial e potencialmente contribuir para a redução de filas e a melhoria da experiência do cliente.
+Solução: Criação de score composto e ranking (Diamante a Bronze) baseado em desempenho, tração e eficiência.
+
+**Resultado:** Suporte direto ao atendimento, agilidade nas consultas e potencial redução de filas nas agências.
+
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_vida_previdencia)
 
@@ -46,11 +49,11 @@ Estruturei a análise de 93 fundos de previdência, utilizando indicadores de de
 
 ## 3. Investigação de Padrões Sazonais — CXSE3 | CAIXA SEGURIDADE
 
-Desenvolvi uma análise orientada a evidências para identificar potenciais oportunidades de investimento, combinando séries históricas, análise exploratória e inferência estatística.
+Problema: Investigar a hipótese de mercado sobre sazonalidade isolada como indicador para oportunidades de investimento.
 
-Apliquei testes de Welch e correção de Holm-Bonferroni para validar hipóteses e controlar falsos positivos, demonstrando que sazonalidade isolada não constitui sinal estatisticamente confiável.
+Solução: Análise estatística utilizando testes de Welch e correção de Holm-Bonferroni para validar hipóteses e mitigar falsos positivos.
 
-**Resultado:** Transformei uma hipótese de mercado em inteligência analítica, identificando limitações e direcionando a evolução para um modelo multifatorial de apoio à decisão.
+**Impacto**: Conclusão metodológica robusta demonstrando que a sazonalidade isolada não era estatisticamente confiável, direcionando o estudo para um modelo multifatorial.
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_seguridade)
 
@@ -58,11 +61,11 @@ Apliquei testes de Welch e correção de Holm-Bonferroni para validar hipóteses
 
 ## 4. Análise Preditiva de Crédito — Lending Club | CAIXAVERSO
 
-Desenvolvi uma solução analítica para antecipar riscos de inadimplência e apoiar decisões estratégicas na gestão de carteiras de crédito, utilizando dados históricos e Machine Learning.
+Problema: Antecipar riscos de inadimplência e apoiar a gestão de carteiras de crédito com uso de tecnologia.
 
-Estruturei a abordagem considerando capacidade preditiva, segmentação de risco, precificação e governança dos dados.
+Solução: Desenvolvimento de solução analítica preditiva utilizando Machine Learning, focando em capacidade preditiva, segmentação de risco e precificação.
 
-**Resultado:** Transformei dados históricos em inteligência preditiva para apoiar decisões de crédito, proteger o capital e promover rentabilidade sustentável.
+**Impacto**: Transformação de dados históricos em inteligência preditiva para proteger capital e promover rentabilidade sustentável.
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixaverso/ML_Lending_Club)
 
@@ -70,21 +73,22 @@ Estruturei a abordagem considerando capacidade preditiva, segmentação de risco
 
 ## 5. Desafio Técnico Integrado — Análise de Dados | CAIXA
 
-Etapa técnica de uma seleção interna para Analista de Dados Sênior, composta por cinco desafios realizados em uma única sessão online de três horas, via Microsoft Teams, com avaliação por banca técnica. Os desafios abrangeram experiência do cliente, indicadores de desempenho, análise de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
+Problema: Etapa eliminatória de seleção interna para Analista de Dados Sênior (5 desafios práticos resolvidos em sessão única de 3 horas avaliada por banca técnica).
 
-**Resultado: Aprovado na etapa técnica**, demonstrando capacidade de integrar diferentes competências analíticas, resolver problemas de negócio e aplicar conhecimentos técnicos com agilidade e consistência.
+Solução: Resolução integrada de problemas envolvendo experiência do cliente, definição de KPIs, manipulação de dados com Python (Pandas), consultas SQL e fundamentos de Machine Learning.
 
+**Impacto:** Aprovado pela banca técnica, comprovando agilidade analítica e domínio ponta a ponta para resolver problemas de negócio.
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/desafios_tecnicos)
 
 ---
 
 ## 6. Inteligência Estratégica em Contratos Públicos — BNDES
 
-Atuei como mentor de uma equipe multidisciplinar em competição nacional, contribuindo para a estruturação da abordagem analítica de uma carteira superior a R$ 400 bilhões em contratos e licitações públicas.
+Problema: Analisar o volume e identificar riscos em uma carteira superior a R$ 400 bilhões em contratos e licitações públicas.
 
-Em colaboração com a equipe, utilizamos Python e Power BI para identificar padrões de contratação, concentração de recursos e potenciais riscos sob as perspectivas de governança e gestão.
+Solução: Atuação como mentor de equipe multidisciplinar utilizando Python e Power BI para mapear padrões de contratação, concentração de recursos e indicadores de governança.
 
-**Resultado:** Projeto finalista em competição nacional, com aplicação de análise de dados para transformar milhares de registros em inteligência executiva e apoiar decisões estratégicas na gestão de recursos públicos.
+**Impacto**: Projeto finalista em competição nacional, convertendo milhares de registros públicos em painéis de inteligência executiva para apoio à decisão.
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/dsa)
 
@@ -92,11 +96,11 @@ Em colaboração com a equipe, utilizamos Python e Power BI para identificar pad
 
 ## 7. Otimização de Receita e Ocupação — Airbnb Nova York | CAIXAVERSO
 
-Desenvolvi uma análise estratégica para identificar fatores determinantes da rentabilidade, ocupação e satisfação dos hóspedes, integrando variáveis geográficas, comerciais e comportamentais.
+Problema: Identificar os fatores determinantes de rentabilidade, taxa de ocupação e satisfação dos hóspedes no mercado imobiliário de NY.
 
-Apliquei análise exploratória e tratamento de dados para identificar oportunidades de receita, imóveis subutilizados e riscos operacionais.
+Solução: Análise exploratória e tratamento de dados cruzando variáveis geográficas, comerciais e comportamentais para mapear imóveis subutilizados e gargalos operacionais.
 
-**Resultado:** Transformei dados de mercado em recomendações estratégicas para otimização de preços, segmentação geográfica, ativação de imóveis e geração de vantagem competitiva.
+**Impacto**: Geração de recomendações estratégicas acionáveis para precificação dinâmica, segmentação regional e aumento de receita.
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixaverso/Airbnb_EDA)
 
