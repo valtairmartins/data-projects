@@ -137,6 +137,7 @@ Autor independente de conteúdos técnicos na plataforma DIO, abordando Engenhar
 
 - [Do Dado Bruto à Decisão Estratégica: Engenharia e Boas Práticas no Power BI](https://dio.me/articles/do-dado-bruto-a-decisao-estrategica-engenharia-e-boas-praticas-no-power-bi-2c6e97937fca)
 - [SQL Analytics na Prática: Transformando Dados em Inteligência de Negócio](https://dio.me/articles/sql-analytics-na-pratica-transformando-dados-em-inteligencia-de-negocio-0ee33b80e192)
+- [O Poder do Python nos Dados: De Funções Nativas a Modelos Avançados](https://dio.me/articles/o-poder-do-python-nos-dados-de-funcoes-nativas-a-modelos-avancados-2c2de08e6824)
 - [Engenharia de Atributos: Transformando Dados em Inteligência para o Negócio](https://dio.me/articles/engenharia-de-atributos-transformando-dados-em-inteligencia-para-o-negocio-31eb513921c2)
 - [Da Hipótese de Negócio à Análise Exploratória: Um Exemplo Prático](https://dio.me/articles/da-hipotese-de-negocio-a-analise-exploratoria-um-exemplo-pratico-e017da8f28d0)
 - [Da Estratégia à Ação: Inteligência de Negócios na Prática](https://dio.me/articles/da-estrategia-a-acao-inteligencia-de-negocios-na-pratica-d2dc3c5d8a15)
