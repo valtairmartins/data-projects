@@ -16,8 +16,9 @@
 
 Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, integrando Engenharia de Dados, Análise de Dados e Ciência de Dados. Minha atuação conecta conhecimento tecnológico, pensamento analítico e visão de negócio para transformar dados em informações relevantes e apoiar decisões estratégicas.
 
+---
 
-# ◈  Projetos 
+# ◈  Projetos em Destaque
 
 ## 1. Análise Estratégica da Inadimplência Habitacional — CAIXA
 
