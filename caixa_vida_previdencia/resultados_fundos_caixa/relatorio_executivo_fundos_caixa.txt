@@ -1,0 +1,69 @@
+COMPARADOR INTELIGENTE DE FUNDOS DE PREVIDÊNCIA CAIXA
+======================================================================
+Data-base: 04/12/2026
+Total de fundos: 93
+Total de categorias: 12
+
+1. DISTRIBUIÇÃO POR CATEGORIA
+Crédito Privado: 8 fundos
+Inflação Ativa: 4 fundos
+Multigestor: 1 fundos
+Multimercado Estratégia Livre Arrojado: 5 fundos
+Multimercado Estratégia Livre Conservador: 6 fundos
+Multimercado Estratégia Livre Moderado: 8 fundos
+Multimercado com renda variável: 18 fundos
+Renda Fixa: 12 fundos
+Renda Fixa Moderado: 7 fundos
+Renda Fixa Pós Fixado: 11 fundos
+Renda Variável Ações Livres: 4 fundos
+Índice de Preços: 9 fundos
+
+2. CLASSIFICAÇÃO GERAL
+Diamante: 0 fundos (0.0%)
+Ouro: 16 fundos (17.2%)
+Prata: 39 fundos (41.9%)
+Bronze: 38 fundos (40.9%)
+
+3. DEZ MELHORES POSICIONADOS NO RANKING GERAL
+1. CAIXA FIC PREV 100 RF | Renda Fixa | Pontuação: 0.8760 | Classificação: Ouro
+2. CAIXA FIC PREV 250 II MULTI RV 15 | Multimercado com renda variável | Pontuação: 0.8552 | Classificação: Prata
+3. CAIXA FIC PREV 250 II RF | Renda Fixa | Pontuação: 0.8511 | Classificação: Prata
+4. CAIXA FIC PREV 250 II MULTI RV 30 | Multimercado com renda variável | Pontuação: 0.8463 | Classificação: Prata
+5. CAIXA FIC PREV 70 RF | Renda Fixa | Pontuação: 0.7971 | Classificação: Ouro
+6. CAIXA FIC PREV 150 MULTI RV 15 | Multimercado com renda variável | Pontuação: 0.7669 | Classificação: Ouro
+7. CAIXA FIC PREV 150 MULTI RV 30 | Multimercado com renda variável | Pontuação: 0.7652 | Classificação: Ouro
+8. CAIXA FIC PREV 200 RF | Renda Fixa | Pontuação: 0.7597 | Classificação: Prata
+9. CAIXA FIC PREV 125 RF ÍNDICES DE PREÇOS | Índice de Preços | Pontuação: 0.7540 | Classificação: Ouro
+10. CAIXA FIC PREV 80 RF ÍNDICES DE PREÇOS | Índice de Preços | Pontuação: 0.7469 | Classificação: Ouro
+
+4. DESTAQUES POR CATEGORIA
+Crédito Privado: CAIXA FIC PREV 125 RF CRED PRIVADO | Classificação: Ouro
+Inflação Ativa: CAIXA FIC PREV 80 RF INFLAÇÃO ATIVA | Classificação: Ouro
+Multigestor: CAIXA FIC PREV 100 MM MULTIGESTOR MULTIESTRATÉGIA | Classificação: Bronze
+Multimercado Estratégia Livre Arrojado: CAIXA FIC PREV 100 MM ESTRATEGIA LIVRE ARROJADO | Classificação: Ouro
+Multimercado Estratégia Livre Conservador: CAIXA FIC PREV 80 MM ESTRATEGIA LIVRE CONSERVADOR | Classificação: Ouro
+Multimercado Estratégia Livre Moderado: CAIXA FIC PREV 60 MM ESTRATEGIA LIVRE | Classificação: Ouro
+Multimercado com renda variável: CAIXA FIC PREV 250 II MULTI RV 15 | Classificação: Prata
+Renda Fixa: CAIXA FIC PREV 100 RF | Classificação: Ouro
+Renda Fixa Moderado: CAIXA FIC PREV 70 RF MODERADO | Classificação: Ouro
+Renda Fixa Pós Fixado: CAIXA FIC PREV 40 RF PÓS FIXADO | Classificação: Ouro
+Renda Variável Ações Livres: CAIXA FIC PREV 125 MULTI RV 70 LIVRE QUANTITATIVO | Classificação: Ouro
+Índice de Preços: CAIXA FIC PREV 125 RF ÍNDICES DE PREÇOS | Classificação: Ouro
+
+5. CRITÉRIOS DE ELEGIBILIDADE
+Diamante: ER acima da média da categoria e IA > 1.
+Ouro: ER acima da média da categoria.
+Prata: fundos dentro da faixa de até 60% do ranking.
+Bronze: fundos restantes ou sem elegibilidade para faixas superiores.
+
+6. NOTAS METODOLÓGICAS
+O ranking utiliza ER e IS com pesos de 50% cada.
+ER representa a eficiência relativa de rentabilidade.
+IS representa a maturidade relativa do fundo.
+IA, IM e IP são indicadores complementares.
+IA compara o retorno no ano com o retorno em 12 meses.
+IM representa uma combinação ponderada dos retornos mensal e anual.
+IP mede a proximidade entre os retornos de 12 meses e do ano.
+Os indicadores não constituem previsão de rentabilidade futura.
+Rentabilidade passada não garante resultados futuros.
+A classificação não representa recomendação de investimento.
