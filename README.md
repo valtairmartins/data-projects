@@ -39,7 +39,7 @@ Estruturei a análise de 93 fundos de previdência, utilizando indicadores de de
 
 **Resultado:** Transformei dados de mercado em inteligência comparativa, facilitando a identificação de fundos de destaque e oferecendo subsídios à equipe para agilizar consultas, apoiar a atuação comercial e potencialmente contribuir para a redução de filas e a melhoria da experiência do cliente.
 
-🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_seguridade)
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_vida_previdencia)
 
 
 ---
