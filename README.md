@@ -14,7 +14,7 @@
 
 **Analista de Sistemas | Pós-graduado em Ciência de Dados e Inteligência Artificial | MBA em Inteligência de Dados Aplicada a Negócios.**
 
-Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, integrando Engenharia de Dados, Análise de Dados e Ciência de Dados. Minha atuação conecta conhecimento tecnológico, pensamento analítico e visão de negócio, para transformar dados em inteligência estratégica, eficiência operacional e valor na experiência do cliente.
+Construo, desde 2017, uma trajetória de desenvolvimento na área de dados, integrando Engenharia de Dados, Análise de Dados e Ciência de Dados. Minha atuação conecta conhecimento tecnológico, pensamento analítico e visão de negócio, para transformar dados em inteligência estratégica, eficiência operacional e valor na experiência do cliente. Atualmente autor independente de artigos técnicos na DIO.
 
 ---
 
@@ -26,53 +26,15 @@ Problema: Estudo técnico desenvolvido em seleção interna para Cientista de Da
 
 Solução: Aplicação de análise exploratória, inferência estatística, métodos econométricos e modelagem de séries temporais (SARIMAX) integrando dados de crédito e indicadores macroeconômicos.
 
-**Impacto**: Pontuação superior a 65 pontos (acima da nota de corte de 60 pontos estabelecida para o nível Sênior no programa Talentos Digitais), produzindo evidências analíticas para a gestão de riscos.
+**Impacto:** Pontuação superior a 65 pontos (acima da nota de corte de 60 pontos estabelecida para o nível Sênior no programa Talentos Digitais), produzindo evidências analíticas para a gestão de riscos.
 
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/inadimplencia_habitacao)
 
 ---
 
-## 2. Inteligência Analítica em Fundos de Previdência — CAIXA | CAIXA VIDA E PREVIDÊNCIA
 
-
-Problema: Agilizar a consulta e comparação de 93 fundos para a equipe comercial de varejo.
-
-Solução: Criação de score composto e ranking (Diamante a Bronze) baseado em desempenho, atratividade e eficiência.
-
-**Resultado:** Suporte direto ao atendimento, agilidade nas consultas e potencial redução de filas nas agências.
-
-
-🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_vida_previdencia)
-
-
----
-
-## 3. Investigação de Padrões Sazonais — CXSE3 | CAIXA SEGURIDADE
-
-Problema: Investigar a hipótese de mercado sobre sazonalidade isolada como indicador para oportunidades de investimento.
-
-Solução: Análise estatística utilizando testes de Welch e correção de Holm-Bonferroni para validar hipóteses e mitigar falsos positivos.
-
-**Impacto**: Conclusão metodológica robusta demonstrando que a sazonalidade isolada não era estatisticamente confiável, direcionando o estudo para um modelo multifatorial.
-
-🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_seguridade)
-
----
-
-## 4. Análise Preditiva de Crédito — Lending Club | CAIXAVERSO
-
-Problema: Antecipar riscos de inadimplência e apoiar a gestão de carteiras de crédito com uso de tecnologia.
-
-Solução: Desenvolvimento de solução analítica preditiva utilizando Machine Learning, focando em capacidade preditiva, segmentação de risco e precificação.
-
-**Impacto**: Transformação de dados históricos em inteligência preditiva para proteger capital e promover rentabilidade sustentável.
-
-🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixaverso/ML_Lending_Club)
-
----
-
-## 5. Desafio Técnico Integrado — Análise de Dados | CAIXA
+## 2. Desafio Técnico Integrado — Análise de Dados | CAIXA
 
 Problema: Etapa eliminatória de seleção interna para Analista de Dados Sênior (5 desafios práticos resolvidos em sessão única de 3 horas avaliada por banca técnica).
 
@@ -82,6 +44,48 @@ Solução: Resolução integrada de problemas envolvendo experiência do cliente
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/gegod/desafios_tecnicos)
 
+
+
+---
+
+## 3. Inteligência Analítica em Fundos de Previdência — AGÊNCIAS CAIXA | CAIXA VIDA E PREVIDÊNCIA
+
+
+Problema: Agilizar a consulta e comparação de 93 fundos para a equipe comercial de varejo.
+
+Solução: Criação de score composto e ranking (Diamante a Bronze) baseado em desempenho, atratividade e eficiência.
+
+**Impacto:** Suporte direto ao atendimento, agilidade nas consultas e potencial redução de filas nas agências.
+
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_vida_previdencia)
+
+
+---
+
+## 4. Investigação de Padrões Sazonais — CXSE3 | CAIXA SEGURIDADE
+
+Problema: Investigar a hipótese de mercado sobre sazonalidade isolada como indicador para oportunidades de investimento.
+
+Solução: Análise estatística utilizando teste de Welch e correção de Holm-Bonferroni para validar hipóteses e mitigar falsos positivos..
+
+**Impacto**: Conclusão metodológica robusta demonstrando que a sazonalidade isolada não era estatisticamente confiável, direcionando o estudo para um modelo multifatorial.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixa_seguridade)
+
+
+---
+
+## 5. Análise Preditiva de Crédito — Lending Club | CAIXAVERSO
+
+Problema: Antecipar riscos de inadimplência e apoiar a gestão de carteiras de crédito com uso de tecnologia.
+
+Solução: Desenvolvimento de solução analítica preditiva utilizando Machine Learning, focando em capacidade preditiva, segmentação de risco e precificação.
+
+**Impacto:** Transformação de dados históricos em inteligência preditiva para proteger capital e promover rentabilidade sustentável.
+
+🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixaverso/ML_Lending_Club)
+
 ---
 
 ## 6. Inteligência Estratégica em Contratos Públicos — BNDES
@@ -90,7 +94,7 @@ Problema: Analisar o volume e identificar riscos em uma carteira superior a R$ 4
 
 Solução: Atuação como mentor de equipe multidisciplinar utilizando Python e Power BI para mapear padrões de contratação, concentração de recursos e indicadores de governança.
 
-**Impacto**: Projeto finalista em competição nacional, convertendo milhares de registros públicos em painéis de inteligência executiva para apoio à decisão.
+**Impacto:** Projeto finalista em competição nacional, convertendo milhares de registros públicos em painéis de inteligência executiva para apoio à decisão.
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/dsa)
 
@@ -102,7 +106,7 @@ Problema: Identificar os fatores determinantes de rentabilidade, taxa de ocupaç
 
 Solução: Análise exploratória e tratamento de dados cruzando variáveis geográficas, comerciais e comportamentais para mapear imóveis subutilizados e gargalos operacionais.
 
-**Impacto**: Geração de recomendações estratégicas acionáveis para precificação dinâmica, segmentação regional e aumento de receita.
+**Impacto:** Geração de recomendações estratégicas acionáveis para precificação dinâmica, segmentação regional e aumento de receita.
 
 🔗 [Acessar projeto no GitHub](https://github.com/valtairmartins/data-projects/tree/main/caixaverso/Airbnb_EDA)
 
