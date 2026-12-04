@@ -124,6 +124,7 @@ Autor independente de conteúdos técnicos na plataforma DIO, abordando Engenhar
 ### 1. Ciência de Dados (Data Science)
 
 - [Machine Learning: Pipeline Completo para Modelos Robustos](https://dio.me/articles/machine-learning-pipeline-completo-para-modelos-robustos-443b9df22697)
+
 - [Engenharia Estatística e Econométrica Aplicada ao Risco de Crédito](https://dio.me/articles/engenharia-estatistica-e-econometrica-aplicada-ao-risco-de-credito-7397271a56dd)
 
 ### 2. Engenharia de Dados (Data Engineering)
